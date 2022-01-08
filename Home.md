@@ -17,7 +17,7 @@ The Fan Percent select entity allows direct control of Fan Percent between 0% an
 The climate entity fan mode only supports Auto or On modes. A fan mode of "On" is equal to Fan Percent 100% while "Auto" will be shown for all Fan Percent settings between 0% and 90%.
 
 ## Gateway Setback Support
-Setback support can be enabled or disabled. This affects how the gateway updates setpoints on devices. The default is to enable setback support with the "Enable Setback Support" integration configuration setting.
+Setback support can be enabled or disabled during integration configuration ("Enable Setback Support"). This affects how the gateway updates setpoints on devices. The default is enabled.
 
 When setback support is enabled the gateway allows three unique setpoints: Day, Night, and Away.
 
