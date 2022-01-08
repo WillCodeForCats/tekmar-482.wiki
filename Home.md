@@ -1,0 +1,18 @@
+# Welcome to the tekmar-482 wiki!
+
+The Gateway 482 allows integration between Home Assistant and a tekmarNet network. Tekmar devices that support tekmarNet will have wire terminals marked "tN4" or "tN2", or you can search Tekmar's website for devices that support tekmarNet communications. The gateway does not enable direct communication with attached Tekmar bus devices: the gateway acts as a buffer to coordinate between devices and the automation interface.
+
+The gateway will send routine reports every minute to update status. Therefore, if settings are changed at the thermostat it may take up to a minute for changes to appear in Home Assistant. However, updates sent to the gateway from Home Assistant result in an immediate response from the gateway, so it will appear commands take effect immediately. A device can still reject a setting which will cause it to be reverted by a later report.
+
+Only Gateway 482 is supported. Gateway 486 does not have a local interface.
+
+## Fan Percent
+
+Fan Percent requires thermostat with fan support and "VENT MODE" set to "ON" in setup. This setting is a duty cycle for operating the fan; not a fan speed. Each 10% will run the fan for 6 minutes per hour. Fan Percent is setback aware with two different settings in the thermostat for Day and Night/Away. If "VENT MODE" is set to "OFF" in setup, any setting between 10% and 100% will result in an constant "on" state at the thermostat while still showing a percent, so it's recommended to disable the Fan Percent select entity if a thermostat is configured with "VENT MODE" set to "OFF".
+
+### Select Entity
+The Fan Percent select entity allows direct control of Fan Percent between 0% and 100% for Day mode or Night/Away mode.
+
+### Climate Entity
+The climate entity fan mode only supports Auto or On modes. A fan mode of "On" is equal to Fan Percent 100% while "Auto" will be shown for all Fan Percent settings between 0% and 90%.
+
