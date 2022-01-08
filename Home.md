@@ -16,3 +16,6 @@ The Fan Percent select entity allows direct control of Fan Percent between 0% an
 ### Climate Entity
 The climate entity fan mode only supports Auto or On modes. A fan mode of "On" is equal to Fan Percent 100% while "Auto" will be shown for all Fan Percent settings between 0% and 90%.
 
+## Limitations
+### Setback and Scene Control
+The Gateway 482 does not support scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. Alternatives are being explored to add scene control, such as through the User Switch 480.
