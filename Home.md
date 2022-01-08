@@ -19,9 +19,9 @@ The climate entity fan mode only supports Auto or On modes. A fan mode of "On" i
 ## Gateway Setback Support
 Setback support can be enabled or disabled during integration configuration ("Enable Setback Support"). This affects how the gateway updates setpoints on devices. The default is enabled.
 
-When setback support is enabled the gateway allows three unique setpoints: Day, Night, and Away.
+When setback support is enabled the gateway allows three unique setpoints: Day, Night, and Away. Use this behavior if you plan to use scenes with a User Switch and/or use schedule support on the thermostats.
 
-When setback support is disabled the gateway will set all setpoints to the same value.
+When setback support is disabled the gateway will set all setpoints to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoint exclusively with Home Assistant scheduled automations.
 
 ## Limitations
 ### Setback and Scene Control
