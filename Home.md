@@ -16,6 +16,10 @@ The Fan Percent select entity allows direct control of Fan Percent between 0% an
 ### Climate Entity
 The climate entity fan mode only supports Auto or On modes. A fan mode of "On" is equal to Fan Percent 100% while "Auto" will be shown for all Fan Percent settings between 0% and 90%.
 
+## Setpoint Groups
+
+Setpoint groups work with setpoint devices (161 and 162) and snowmelt devices. When a setpoint group is switched on or off, a message is broadcast to all devices rather than individually addressing a single device. If you switch a setpoint gorup on or off where there aren't any devices assigned to that group, the setpoint group switch will not maintain its on/off state.
+
 ## Gateway Setback Support
 Setback support can be enabled or disabled during integration configuration ("Enable Setback Support"). This affects how the gateway updates setpoints on devices. The default is enabled.
 
