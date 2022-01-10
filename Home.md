@@ -30,3 +30,8 @@ When setback support is disabled the gateway will set all setpoints to the same 
 ## Limitations
 ### Setback and Scene Control
 The Gateway 482 does not support scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. Alternatives are being explored to add scene control, such as through the User Switch 480.
+
+### Device Address Changes
+Tekmar devices can automatically address and notify of address changes - this is not supported in the integration because the device address is part of the entity unique ID. The integration will need to be reloaded to pick up new devices, and any history associated with the old address will be lost.
+
+To avoid this issue assign a fixed address for each device instead of using AUTO mode. With the "installer" access level, go to Toolbox -> Address and set the address. The easiest way is to use start with AUTO mode to see what address it chooses, then select that address.
