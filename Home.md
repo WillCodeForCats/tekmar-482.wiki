@@ -27,7 +27,6 @@ When setback support is enabled the gateway allows three unique setpoints: Day, 
 
 When setback support is disabled the gateway will set all setpoints to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoint exclusively with Home Assistant scheduled automations.
 
-
 ## Time Synchronization
 
 The integration will synchronize time on the Tekmar network with the local time from Home Assistant at startup and every 24 hours after.
@@ -40,3 +39,11 @@ The Gateway 482 does not support scenes or setback control (the home/away/sleep 
 Tekmar devices can automatically address and notify of address changes - this is not supported in the integration because the device address is part of the entity unique ID. The integration will need to be reloaded to pick up new devices, and any history associated with the old address will be lost.
 
 To avoid this issue assign a fixed address for each device instead of using AUTO mode. With the "installer" access level, go to Toolbox -> Address and set the address. The easiest way is to use start with AUTO mode to see what address it chooses, then select that address.
+
+### Gateway Protocol Version
+Some features are not available on older versions of the gateway:
+* Setpoint Groups and Humidity (sensor and setpoints) requires Protocol 2 or 3.
+* Floor Temperature sensor requires Protocol 3.
+* Slab setpoint is only available as a separate setpoint on Protocol 3 gateways (slab minimum target temperature when both room and floor sensing is configured).
+
+This integration was tested and developed on Gateway 482 firmware version 154 protocol 3. Older gateways may only support protocol 1 or 2. The firmware version and protocol version are shown on the device page in Home Assistant.
