@@ -27,6 +27,11 @@ When setback support is enabled the gateway allows three unique setpoints: Day, 
 
 When setback support is disabled the gateway will set all setpoints to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoint exclusively with Home Assistant scheduled automations.
 
+
+## Time Synchronization
+
+The integration will synchronize time on the Tekmar network with the local time from Home Assistant at startup and every 24 hours after.
+
 ## Limitations
 ### Setback and Scene Control
 The Gateway 482 does not support scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. Alternatives are being explored to add scene control, such as through the User Switch 480.
