@@ -42,7 +42,7 @@ To avoid this issue assign a fixed address for each device instead of using AUTO
 
 ### Gateway Protocol Version
 Some features are not available on older versions of the gateway:
-* Setpoint Groups and Humidity (sensor and setpoints) requires Protocol 2 or 3.
+* Setpoint Groups and Humidity requires Protocol 2 or 3.
 * Floor Temperature sensor requires Protocol 3.
 * Slab setpoint is only available as a separate setpoint on Protocol 3 gateways (slab minimum target temperature when both room and floor sensing is configured).
 
