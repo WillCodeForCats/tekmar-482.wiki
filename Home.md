@@ -19,7 +19,9 @@ The climate entity fan mode only supports Auto or On modes. A fan mode of "On" i
 ## Humidity and the Climate Entity
 The Home Assistant climate entity only allows one setpoint for humidity. It's possible in some configurations to have both a minimum humidity setpoint and a maximum humidity setpoint, if the Tekmar thermostat is configured for both HUM and DEHUM options in setup.
 
-If this condition is present, the humidity setpoint will not be in the climate entity. Instead, two separate entities for minimum humidity setpoint (humidification) and maximum humidity setpoint (dehumidification) will be used.
+If this condition is present, the humidity setpoint will not be in the climate entity. Instead, two separate number entities for minimum humidity setpoint (humidification) and maximum humidity setpoint (dehumidification) will be used.
+
+If only one of HUM or DEHUM is configured in the thermostat, the climate entity humidity setting will automatically determine if it should set the humidity minimum or maximum setpoint on the thermostat.
 
 ## Setpoint Groups
 
