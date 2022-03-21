@@ -59,3 +59,6 @@ This integration was tested and developed on Gateway 482 firmware version 154 pr
 Because the Gateway 482 does not report serial numbers or any other unique ID that we can use with Home Assistant, according to the entity registry developer documentation we are using the "Unique ID of last resort" which is based on the Config Entry ID. This means if you uninstall and reinstall the integration you will lose all historical data, although the entity names will remain the same.
 
 Entity names are based on the device type and device address.
+
+### Unsupported Values
+It's possible to send unsupported values (such as a temperature setpoint) to the gateway because the gateway doesn't know the actual settings on the thermostats. If this happens, the thermostat will reject the value and the gateway will send a response back to Home Assistant with a value which will be different from the requested one. This isn't a bug, but can be confusing.
