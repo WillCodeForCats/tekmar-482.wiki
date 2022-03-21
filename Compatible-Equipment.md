@@ -1,4 +1,5 @@
-* tekmarNet4 Gateway 482 - Serial Interface
+The following is a list of equipment compatible with the Gateway 482:
+
 * tekmarNet4 Setpoint Control 161 - 1 Stage Heat
 * tekmarNet4 Setpoint Control 162 - 1 Stage Heat/Cool
 * tekmarNet2 Thermostat 527 - 1 Stage Heat
@@ -22,3 +23,5 @@
 * Snow Melting Control 654
 * Snow Melting Control 670
 * Snow Melting Control 671 
+
+Wi-fi and other "cloud" Tekmar devices (such as the Gateway 486) are not compatible.
