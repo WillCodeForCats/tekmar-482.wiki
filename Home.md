@@ -40,7 +40,7 @@ The integration will synchronize time on the Tekmar network with the local time 
 
 ## Limitations
 ### Setback and Scene Control
-The Gateway 482 does not support scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. Alternatives are being explored to add scene control, such as through the User Switch 480.
+The Gateway 482 does not support scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. You can change scene through the User Switch 480 (manually or by using the wired inputs).
 
 ### Device Address Changes
 Tekmar devices can automatically address and notify of address changes - this is not supported in the integration because the device address is part of the entity unique ID. The integration will need to be reloaded to pick up new devices, and any history associated with the old address will be lost.
@@ -54,3 +54,8 @@ Some features are not available on older versions of the gateway:
 * Slab setpoint is only available as a separate setpoint on Protocol 3 gateways (slab minimum target temperature when both room and floor sensing is configured).
 
 This integration was tested and developed on Gateway 482 firmware version 154 protocol 3. Older gateways may only support protocol 1 or 2. The firmware version and protocol version are shown on the device page in Home Assistant.
+
+### Entity Unique IDs
+Because the Gateway 482 does not report serial numbers or any other unique ID that we can use with Home Assistant, according to the entity registry developer documentation we are using the "Unique ID of last resort" which is based on the Config Entry ID. This means if you uninstall and reinstall the integration you will lose all historical data, although the entity names will remain the same.
+
+Entity names are based on the device type and device address.
