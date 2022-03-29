@@ -6,6 +6,13 @@ The gateway will send routine reports every minute to update status. Therefore, 
 
 Only Gateway 482 is supported. Gateway 486 does not have a local interface.
 
+## Gateway Setback Support
+Setback support can be enabled or disabled in the gateway by an integration configuration option ("Enable Setback Support"). This affects how the gateway handles updating setpoints on devices. The default is **disabled**. To change this setting click on "Configure" on your integrations panel in Home Assistant (Configuration -> Devices & Services -> Integrations).
+
+When setback support is enabled the gateway allows three unique setpoints: Day (Wake), Night (Sleep), and Away. Use this behavior if you plan to use the schedule support on the thermostats or change scenes with a Tekmar User Switch. Some devices support four event schedules: Wake, Occ, UnOcc, and Sleep. For these devices the gateway sets Wake = Occ and UnOcc = Sleep.
+
+When setback support is disabled the gateway will set all setpoints on a device to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoints exclusively with Home Assistant scheduled automations. Setting schedules to OFF in thermostat setup is recommended.
+
 ## Fan Percent
 
 Fan Percent requires thermostat with fan support and "VENT MODE" set to "ON" in setup. This setting is a duty cycle for operating the fan; not a fan speed. Each 10% will run the fan for 6 minutes per hour. Fan Percent is setback aware with two different settings in the thermostat for Day and Night/Away. If "VENT MODE" is set to "OFF" in setup, any setting between 10% and 100% will result in an constant "on" state at the thermostat while still showing a percent, so it's recommended to disable the Fan Percent select entity if a thermostat is configured with "VENT MODE" set to "OFF".
@@ -26,13 +33,6 @@ If only one of HUM or DEHUM is configured in the thermostat, the climate entity 
 ## Setpoint Groups
 
 Setpoint groups work with setpoint devices (161 and 162) and snowmelt devices. When a setpoint group is switched on or off, a message is broadcast to all devices rather than individually addressing a single device. If you switch a setpoint group on or off when there aren't any devices assigned to that group, the setpoint group switch will not maintain its on/off state.
-
-## Gateway Setback Support
-Setback support can be enabled or disabled during integration configuration ("Enable Setback Support"). This affects how the gateway updates setpoints on devices. The default is enabled.
-
-When setback support is enabled the gateway allows three unique setpoints: Day, Night, and Away. Use this behavior if you plan to use scenes with a User Switch and/or use schedule support on the thermostats.
-
-When setback support is disabled the gateway will set all setpoints to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoint exclusively with Home Assistant scheduled automations.
 
 ## Time Synchronization
 
