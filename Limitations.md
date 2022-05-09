@@ -4,7 +4,9 @@ Some features are not available on older versions of the gateway:
 * Floor Temperature sensor requires Protocol 3.
 * Slab setpoint is only available as a separate setpoint on Protocol 3 gateways (slab minimum target temperature when both room and floor sensing is configured).
 
-This integration was tested and developed on Gateway 482 firmware version 154 protocol 3. Older gateways may only support protocol 1 or 2. The firmware version and protocol version are shown on the device page in Home Assistant. Firmware updates are available from Tekmar.
+This integration was tested and developed on Gateway 482 firmware version 154 protocol 3. Older gateways may only support protocol 1 or 2. The firmware version and protocol version are shown on the device page in Home Assistant.
+
+Firmware updates are available from Tekmar. Protocol 3 is recommend.
 
 ## Setback and Scene Control
 The Gateway 482 does not support changing scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. You can change scenes manually through the User Switch 480 (by pressing the buttons or by using the wired inputs).
