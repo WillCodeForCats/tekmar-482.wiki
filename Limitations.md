@@ -21,3 +21,8 @@ To avoid this issue you must assign a fixed address for each device instead of u
 
 ## Entity Unique IDs
 Because the Gateway 482 does not report serial numbers or any other unique ID that we can use with Home Assistant, according to the entity registry developer documentation we are using the "Unique ID of last resort" which is based on the Config Entry ID. This means if you uninstall and reinstall the integration you will lose all historical data, although the entity names will remain the same. Entity names are based on the device type and device address.
+
+## Power Failure Recovery
+Some devices are slower than others in initializing their network communications. This may cause the "slow" devices to not appear at integration start up time if the Gateway 482 powers on before all network devices have initialized.
+
+One workaround for this behavior is to use a smart plug with the Gateway 482. You can either delay its power on with plugs that support powering up in the "off" state (for example, on a Zooz ZEN15 set parameter 21 to 2, or on a ZEN25 set parameter 1 to 2) then turn on after 30 seconds, or power cycle the Gateway 482 and reload the integration after.
