@@ -6,7 +6,9 @@ Some features are not available on older versions of the gateway:
 
 This integration was tested and developed on Gateway 482 firmware version 154 protocol 3. Older gateways may only support protocol 1 or 2. The firmware version and protocol version are shown on the device page in Home Assistant.
 
-Firmware updates are available from Tekmar. Updating to protocol 3 is recommend.
+<img width="336" alt="Screen Shot 2022-12-12 at 11 36 34 AM" src="https://user-images.githubusercontent.com/48533968/207137902-9eca17b4-e760-48f6-9a9a-28d5990c00b9.png">
+
+Firmware updates are available from Tekmar.
 
 ## Setback and Scene Control
 The Gateway 482 does not support changing scenes or setback control (the home/away/sleep thing). It can change setpoints used by different modes, but not a device or network scene change. You can change scenes manually through the User Switch 480 (by pressing the buttons or by using the wired inputs).
