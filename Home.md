@@ -4,7 +4,7 @@ The Gateway 482 allows integration between Home Assistant and a tekmarNet networ
 
 The gateway will send routine reports every minute to update status. Therefore, if settings are changed at the thermostat it may take up to a minute for changes to appear in Home Assistant. However, updates sent to the gateway from Home Assistant result in an immediate response from the gateway, so it will appear commands take effect immediately. A device can still reject a setting which will cause it to be reverted by a later report.
 
-Only Gateway 482 is supported. Gateway 486 does not have a local interface.
+Only Gateway 482 is supported. The Gateway 486 is cloud-only without a local interface or API.
 
 ## Gateway Setback Support
 Setback support can be enabled or disabled in the gateway by an integration configuration option ("Enable Setback Support"). This affects how the gateway handles updating setpoints on devices. The default is **disabled**. To change this setting click on "Configure" on your integrations panel in Home Assistant (Configuration -> Devices & Services -> Integrations).
