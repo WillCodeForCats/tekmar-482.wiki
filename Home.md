@@ -11,7 +11,7 @@ Setback support can be enabled or disabled in the gateway by an integration conf
 
 When setback support is enabled the gateway allows three unique setpoints: Day (Wake), Night (Sleep), and Away. Use this behavior if you plan to use the schedule support on the thermostats or change scenes with a Tekmar User Switch. Some devices support four event schedules: Wake, Occ, UnOcc, and Sleep. For these devices the gateway sets Wake = Occ and UnOcc = Sleep. When setback support is enabled up to six `number` entities (3 for heat and 3 for cool) for each of the three setpoints (Day, Night, Away) will be available. Changing the setpoint in the `climate` entity will adjust the setpoint for the active setback state.
 
-When setback support is disabled (default) the gateway will set all setpoints on a device to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoints exclusively with Home Assistant scheduled automations. Setting schedules to OFF in thermostat setup is recommended. When setback support is disabled only one `number` entity will be available for heat and cool setpoints.
+When setback support is disabled (default) the gateway will set all setpoints on a device to the same value. Use this behavior if you do not use network scenes or schedules, such as if you plan to change setpoints exclusively with Home Assistant scheduled automations. Setting schedules to OFF in thermostat setup is recommended if you want to control exclusively with Home Assistant. When setback support is disabled only one `number` entity will be available for heat and cool setpoints.
 
 
 ## Fan Percent
